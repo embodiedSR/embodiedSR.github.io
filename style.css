@@ -551,9 +551,6 @@ p { margin: 0; }
 .sched .is-talk .who { color: var(--ink); font-size: 16.5px; }
 .sched .is-break { background: var(--panel); }
 .sched .is-break .e { color: var(--muted); }
-.sched .items { display: block; margin-top: 6px; }
-.sched .it { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; padding: 2px 0; font-size: 14px; line-height: 1.45; color: var(--ink-2); }
-.sched .it-t { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* ==========================================================================
    Accepted papers / demos — compact list
